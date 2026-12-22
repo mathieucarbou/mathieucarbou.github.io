@@ -63,3 +63,9 @@ The original Maven plugin for managing source-file license headers.
 ESP32 firmware for measuring camera shutter speeds — where photography and embedded engineering meet.
 
 [Documentation](https://mathieu.carbou.me/MycilaShutterSpeedTester){ .md-button } [Source code](https://github.com/mathieucarbou/MycilaShutterSpeedTester){ .md-button }
+
+### 🖼️ Lightroom S3 Publisher
+
+An open-source Adobe Lightroom Classic plug-in to publish photos to S3-compatible object storage — available on the Adobe Marketplace / Exchange.
+
+[Documentation](https://mathieu.carbou.me/lightroom-s3-publisher/){ .md-button } [Source code](https://github.com/mathieucarbou/lightroom-s3-publisher){ .md-button }

@@ -36,4 +36,12 @@ Photography and astrophotography are a big part of my life outside software engi
 
     [:octicons-arrow-right-24: Project](https://mathieu.carbou.me/MycilaShutterSpeedTester)
 
+-   :material-image-multiple:{ .lg .middle } **Lightroom S3 Publisher**
+
+    ---
+
+    Open-source Lightroom Classic plug-in to publish photos to S3-compatible object storage.
+
+    [:octicons-arrow-right-24: Project](https://mathieu.carbou.me/lightroom-s3-publisher/)
+
 </div>
