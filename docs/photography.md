@@ -28,6 +28,14 @@ Photography and astrophotography are a big part of my life outside software engi
 
     [:octicons-arrow-right-24: AstroBin](https://app.astrobin.com/u/mathieucarbou)
 
+-   :material-telescope:{ .lg .middle } **Astro Workbench**
+
+    ---
+
+    Simulate, compare and optimize optical setups for solar, lunar, planetary and deep-sky imaging.
+
+    [:octicons-arrow-right-24: Open Astro Workbench](https://astro-workbench.mathieu.photography)
+
 -   :material-camera:{ .lg .middle } **MycilaShutterSpeedTester**
 
     ---

@@ -91,6 +91,38 @@
   margin-bottom: 0.25em;
 }
 
+/* Astro Workbench screenshots */
+.astro-workbench-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.astro-workbench-gallery figure {
+  min-width: 0;
+  margin: 0;
+  padding: 0.55rem;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+}
+
+.astro-workbench-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.2rem;
+}
+
+.astro-workbench-gallery figcaption {
+  padding: 0.5rem 0.15rem 0.1rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
 /* On desktop the top tabs already provide navigation, so the duplicate
    single-entry nav tree below the profile links is hidden. */
 @media screen and (min-width: 76.25em) {

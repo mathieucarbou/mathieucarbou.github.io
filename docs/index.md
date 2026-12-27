@@ -92,4 +92,10 @@ An open-source Adobe Lightroom Classic plug-in to publish photos to S3-compatibl
 
 [:octicons-arrow-right-24: Documentation](https://mathieu.carbou.me/lightroom-s3-publisher/){ .md-button } [Source code](https://github.com/mathieucarbou/lightroom-s3-publisher){ .md-button }
 
+### 🔭 [Astro Workbench](https://astro-workbench.mathieu.photography)
+
+A free, mobile-friendly web app to simulate, compare and optimize astrophotography setups for solar, lunar, planetary and deep-sky imaging. Calculate image scale, field of view and sampling, preview target framing, and save custom equipment setups. Available in five languages.
+
+[Open Astro Workbench](https://astro-workbench.mathieu.photography){ .md-button }
+
 See also the [full project list](projects.md).
