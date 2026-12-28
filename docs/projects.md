@@ -58,6 +58,18 @@ The original Maven plugin for managing source-file license headers.
 
 [Documentation](https://mathieu.carbou.me/license-maven-plugin/){ .md-button } [Source code](https://github.com/mathieucarbou/license-maven-plugin){ .md-button }
 
+### 📸 MycilaShutterSpeedTester
+
+ESP32 firmware for measuring camera shutter speeds — where photography and embedded engineering meet.
+
+[Documentation](https://mathieu.carbou.me/MycilaShutterSpeedTester){ .md-button } [Source code](https://github.com/mathieucarbou/MycilaShutterSpeedTester){ .md-button }
+
+### 🖼️ Lightroom S3 Publisher
+
+An open-source Adobe Lightroom Classic plug-in to publish photos to S3-compatible object storage — available on the Adobe Marketplace / Exchange.
+
+[Documentation](https://mathieu.carbou.me/lightroom-s3-publisher/){ .md-button } [Source code](https://github.com/mathieucarbou/lightroom-s3-publisher){ .md-button }
+
 ### 🔭 Astro Workbench
 
 A free, mobile-friendly web app to simulate, compare and optimize optical setups for solar, lunar, planetary and deep-sky imaging. It calculates image scale, field of view and focal ratio, evaluates sampling against seeing and the Nyquist criterion, previews target framing and tracking margins, and lets you save setups and customize your equipment catalog. Available in English, French, German, Spanish and Italian.
@@ -92,15 +104,3 @@ A free, mobile-friendly web app to simulate, compare and optimize optical setups
 </figure>
 
 </div>
-
-### 📸 MycilaShutterSpeedTester
-
-ESP32 firmware for measuring camera shutter speeds — where photography and embedded engineering meet.
-
-[Documentation](https://mathieu.carbou.me/MycilaShutterSpeedTester){ .md-button } [Source code](https://github.com/mathieucarbou/MycilaShutterSpeedTester){ .md-button }
-
-### 🖼️ Lightroom S3 Publisher
-
-An open-source Adobe Lightroom Classic plug-in to publish photos to S3-compatible object storage — available on the Adobe Marketplace / Exchange.
-
-[Documentation](https://mathieu.carbou.me/lightroom-s3-publisher/){ .md-button } [Source code](https://github.com/mathieucarbou/lightroom-s3-publisher){ .md-button }
